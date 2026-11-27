@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cidade em Dados - Indicadores e comparação dos municípios de Pernambuco.">
+    <title>Cidade em Dados | Pernambuco</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="logo">
+            <span class="logo-icon">▦</span>
+            <div>
+                <h1>CIDADE<span>EM DADOS</span></h1>
+                <small>INTELIGÊNCIA MUNICIPAL</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#comparacao">Comparar</a>
+            <a href="#ranking">Ranking</a>
+            <a href="#indicadores">Indicadores</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <span class="etiqueta">DADOS DE PERNAMBUCO</span>
+
+            <h2>Conheça sua cidade.<br>
+                <span>Entenda Pernambuco.</span>
+            </h2>
+
+            <p>
+                Explore dados, compare municípios e descubra informações
+                sobre o desenvolvimento das cidades pernambucanas.
+            </p>
+
+            <a href="#comparacao" class="botao-principal">
+                Explorar municípios →
+            </a>
+        </section>
+
+        <section class="resumo">
+            <div class="resumo-card">
+                <span>POPULAÇÃO DE PERNAMBUCO</span>
+                <h3>9.058.931</h3>
+                <small>Censo IBGE 2022</small>
+            </div>
+
+            <div class="resumo-card">
+                <span>MUNICÍPIOS CADASTRADOS</span>
+                <h3 id="totalCidades">15</h3>
+                <small>Municípios selecionados</small>
+            </div>
+
+            <div class="resumo-card">
+                <span>FONTE PRINCIPAL</span>
+                <h3>IBGE</h3>
+                <small>Censo Demográfico 2022</small>
+            </div>
+        </section>
+
+        <section class="secao" id="comparacao">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">ANÁLISE MUNICIPAL</span>
+                    <h2>Compare municípios</h2>
+                    <p>Selecione duas cidades para visualizar as diferenças.</p>
+                </div>
+            </div>
+
+            <div class="seletores">
+
+                <div class="campo">
+                    <label for="cidade1">Primeiro município</label>
+                    <select id="cidade1"></select>
+                </div>
+
+                <div class="campo">
+                    <label for="cidade2">Segundo município</label>
+                    <select id="cidade2"></select>
+                </div>
+
+                <button id="compararBtn" class="botao-principal">
+                    Comparar cidades
+                </button>
+
+            </div>
+
+            <div id="resultadoComparacao" class="resultado">
+            </div>
+
+        </section>
+
+        <section class="secao" id="ranking">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">POPULAÇÃO MUNICIPAL</span>
+                    <h2>Ranking das cidades</h2>
+                    <p>Municípios organizados por população residente.</p>
+                </div>
+            </div>
+
+            <div class="busca">
+                <input
+                    type="search"
+                    id="pesquisaCidade"
+                    placeholder="Pesquisar município..."
+                    aria-label="Pesquisar município"
+                >
+            </div>
+
+            <div id="listaRanking" class="ranking-lista"></div>
+
+            <small class="observacao">
+                Ranking baseado na população do Censo Demográfico 2022.
+            </small>
+
+        </section>
+        
+<section class="secao" id="dadosMunicipais">
+
+    <div class="titulo-secao">
+        <span class="etiqueta">CONSULTA MUNICIPAL</span>
+        <h2>Indicadores da sua cidade</h2>
+        <p>Selecione um município para consultar informações oficiais.</p>
+    </div>
+
+    <div class="campo">
+        <label for="municipioConsulta">Escolha o município</label>
+        <select id="municipioConsulta">
+            <option value="2609600">Olinda</option>
+            <option value="2611606">Recife</option>
+            <option value="2610707">Paulista</option>
+            <option value="2607901">Jaboatão dos Guararapes</option>
+            <option value="2604106">Caruaru</option>
+            <option value="2611101">Petrolina</option>
+        </select>
+    </div>
+
+    <div id="dadosSaneamento" class="indicadores-grid">
+        <p>Selecione uma cidade para consultar os dados.</p>
+    </div>
+
+</section>
+
+        <section class="secao" id="indicadores">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="etiqueta">DESENVOLVIMENTO MUNICIPAL</span>
+                    <h2>Indicadores públicos</h2>
+                    <p>Novas áreas de análise para o projeto.</p>
+                </div>
+            </div>
+
+            <div class="indicadores-grid">
+
+                <article class="indicador-card">
+                    <span class="indicador-icone">💧</span>
+                    <h3>Saneamento básico</h3>
+                    <p>Abastecimento de água, coleta e tratamento de esgoto.</p>
+                    <span class="status">Base oficial a integrar</span>
+                </article>
+
+                   <article class="indicador-card">
+    <span class="indicador-icone">📚</span>
+    <h3>Educação</h3>
+
+    <div id="dadosEducacao">
+        <p>Selecione um município para consultar os dados.</p>
+    </div>
+
+    <span class="status">Fonte: INEP — Censo Escolar 2025</span>
+</article>
+
+                <article class="indicador-card">
+                    <span class="indicador-icone">🏥</span>
+                    <h3>Saúde</h3>
+                    <p>Informações sobre atendimento e estrutura de saúde.</p>
+                    <span class="status">Base oficial a integrar</span>
+                </article>
+
+                <article class="indicador-card">
+                    <span class="indicador-icone">🚌</span>
+                    <h3>Mobilidade</h3>
+                    <p>Transporte público e infraestrutura urbana.</p>
+                    <span class="status">Base oficial a integrar</span>
+                </article>
+
+                <article class="indicador-card">
+                    <span class="indicador-icone">🛡️</span>
+                    <h3>Segurança</h3>
+                    <p>Dados públicos sobre segurança e ocorrências.</p>
+                    <span class="status">Base oficial a integrar</span>
+                </article>
+
+                <article class="indicador-card">
+                    <span class="indicador-icone">🌱</span>
+                    <h3>Meio ambiente</h3>
+                    <p>Informações ambientais e sustentabilidade municipal.</p>
+                    <span class="status">Base oficial a integrar</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="fontes">
+            <h2>Fontes de informação</h2>
+            <p>Os dados populacionais desta versão têm como referência o Censo Demográfico 2022.</p>
+
+            <div class="fontes-links">
+                <a href="https://www.ibge.gov.br/" target="_blank" rel="noopener noreferrer">IBGE ↗</a>
+                <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa" target="_blank" rel="noopener noreferrer">SINISA ↗</a>
+                <a href="https://www.gov.br/inep/pt-br" target="_blank" rel="noopener noreferrer">INEP ↗</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>CIDADE EM DADOS</h3>
+        <p>Informação pública para compreender e transformar cidades.</p>
+        <small>Projeto demonstrativo independente · Pernambuco</small>
+    </footer>
+
+</body>
+</html>
